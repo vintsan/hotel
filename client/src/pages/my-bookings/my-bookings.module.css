@@ -1,0 +1,76 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text-color);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px var(--shadow);
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.table th {
+  background-color: #1a1a2e;
+  color: #fff;
+  font-weight: 600;
+}
+
+.table tr:nth-child(even) {
+  background-color: var(--hover-bg);
+}
+
+.table tr:hover {
+  background-color: var(--hover-bg);
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.active {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.cancelled {
+  background-color: #fce4ec;
+  color: #c62828;
+}
+
+.completed {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.empty {
+  text-align: center;
+  padding: 60px;
+  color: var(--secondary-text);
+  font-size: 16px;
+}
+
+.roomLink {
+  color: var(--primary);
+  text-decoration: underline;
+}
